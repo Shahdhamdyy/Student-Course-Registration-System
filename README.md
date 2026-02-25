@@ -2,7 +2,6 @@
 
 A simple console-based Java application for managing students, courses, registrations, and grades.
 
-This project was created as part of an academic assessment to practice Java fundamentals and Object-Oriented Programming concepts.
 
 ---
 
